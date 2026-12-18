@@ -3,7 +3,7 @@ title: "KEYWEE"
 github: "https://github.com/Sidharth8882/KEYWEE.git"
 description: "its a key chain with a oled screen and a gyro paired with seed xiao esp2s3  with tracker funtionality\n"
 created_at: "2026-11-06"
-total_time: "5h"
+total_time: "8.5h"
 ---
 
 # November 8, 2026: I made the schematic
@@ -15,3 +15,11 @@ I made the schematic of the keywee.i had to research a lot because i new to gyro
 ![](https://fabricate.hackclub-assets.com/49ee0d11c1b48126714958ad476761e04a464bbd63f98a76fdea9c8400659fb0/image-png/Screenshot%202026-11-08%20183844.png)
 
 **Total time spent: 5h**
+
+# December 18, 2026: I MADE NEW SCHEMATIC
+<!-- fabricate:entry 6778 -->
+
+![](https://fabricate.hackclub-assets.com/af112258af6521a3b211cee17c0751fb53de0e83cfcb9e4872b5eafcbf483216/image-png/image.png)
+OKAY TODAY I MADE A BRAND NEW SCHEMATIC FOR MY KEYWEE.THIS IS BECAUSE MY OLD KICAD FILES WHERE IN MY MOMS OFFICE LAPTOP WHICH I BROKE AFTER PLACING PEN ON THE SCREEN AND CLOSING IT.NOW I MADE THIS ON MY BRAND NEW LAPTOP.I HAVE CHANGED SOME THINGS FROM THE LAST DESIGN LIKE WIRING THE GYRO INT PIN TO D1 PIN SO IT WORK EVEN IF THE MICROCONTROLLER IS IN  DEEP SLEEP.I ALSO CHANGED THE SYMBOL OF THE MICROCONTROLLER AND DELETED THE SYMBOL OF THE BATTERY.
+
+**Total time spent: 3h 30m**
