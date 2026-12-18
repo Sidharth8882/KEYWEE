@@ -3,7 +3,7 @@ title: "KEYWEE"
 github: "https://github.com/Sidharth8882/KEYWEE.git"
 description: "its a key chain with a oled screen and a gyro paired with seed xiao esp2s3  with tracker funtionality\n"
 created_at: "2026-11-06"
-total_time: "8.5h"
+total_time: "13.30h"
 ---
 
 # November 8, 2026: I made the schematic
@@ -23,3 +23,15 @@ I made the schematic of the keywee.i had to research a lot because i new to gyro
 OKAY TODAY I MADE A BRAND NEW SCHEMATIC FOR MY KEYWEE.THIS IS BECAUSE MY OLD KICAD FILES WHERE IN MY MOMS OFFICE LAPTOP WHICH I BROKE AFTER PLACING PEN ON THE SCREEN AND CLOSING IT.NOW I MADE THIS ON MY BRAND NEW LAPTOP.I HAVE CHANGED SOME THINGS FROM THE LAST DESIGN LIKE WIRING THE GYRO INT PIN TO D1 PIN SO IT WORK EVEN IF THE MICROCONTROLLER IS IN  DEEP SLEEP.I ALSO CHANGED THE SYMBOL OF THE MICROCONTROLLER AND DELETED THE SYMBOL OF THE BATTERY.
 
 **Total time spent: 3h 30m**
+
+# December 18, 2026 (entry 2): my man i completed the pcb
+<!-- fabricate:entry 6787 -->
+
+![](https://fabricate.hackclub-assets.com/3ef903ab931c8054304871480d5f690dd01dbee6df51d7e1c512ba91c04aed3e/image-png/Screenshot%202026-12-19%20053312.png)
+![](https://fabricate.hackclub-assets.com/09ec7b59c8588e147ea7140c50a542fedb11f28e0dd29eb68168ab20c08c8b9a/image-png/Screenshot%202026-12-19%20065518.png)
+![](https://fabricate.hackclub-assets.com/eb35a4ce11a707ffe4b6a282d0c675750bdce722aec54a5930986050003be8a6/image-png/Screenshot%202026-12-19%20065531.png)
+![](https://fabricate.hackclub-assets.com/9eba38c8801234086503c3728cfad3f43c76fed7c112b5210626741bd3153a3e/image-png/Screenshot%202026-12-19%20065545.png)
+![](https://fabricate.hackclub-assets.com/5cfa3b689f4433fd1361d52f2e9a6626795939c2f62083415ef957968b3787c3/image-png/Screenshot%202026-12-19%20065648.png)
+guys i completed the pcb .i am really happy that this pcb turn out to be very beautiful .the thing iam really proud of is i didnt used via when routing.i added a squere on the pcb so i can solder a lipo battery under the microcontroller vbat pad.i added 4 m2 holes.and its a work of art right............guys.it took a while to make the propotion correct and looking aesthetically good and the positioning symmetry.all right iam going to sleep it is 2pm .
+
+**Total time spent: 5h**
