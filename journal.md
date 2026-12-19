@@ -3,7 +3,7 @@ title: "KEYWEE"
 github: "https://github.com/Sidharth8882/KEYWEE.git"
 description: "its a key chain with a oled screen and a gyro paired with seed xiao esp2s3  with tracker funtionality\n"
 created_at: "2026-11-06"
-total_time: "26h"
+total_time: "26h18m"
 ---
 
 # November 8, 2026: I made the schematic
@@ -58,3 +58,14 @@ okay okay okay .today iam tooo proud that i completed a complex coding myself wi
  i dont know will fully work but i am confident some of will work without no proble
 
 **Total time spent: 4h 30m**
+
+# December 19, 2026 (entry 3): finished case
+<!-- fabricate:entry 6933 -->
+
+![](https://fabricate.hackclub-assets.com/183e6e5c5fedfab1d919df82a1b849cf9173365df340758a2b08b5a69503d2c0/image-png/Screenshot%202026-12-19%20215650.png)
+![](https://fabricate.hackclub-assets.com/058787228029f635333f683d3e97726bed1830544ee7d98d574d6ecaaba22baa/image-png/Screenshot%202026-12-19%20230344.png)
+![](https://fabricate.hackclub-assets.com/e41e44d8db175cbc2d84d4bc86903216a9b3f80805d3772e409a07cbbeefa9c5/image-png/Screenshot%202026-12-19%20214806.png)
+![](https://fabricate.hackclub-assets.com/cc24de3f44bd2cdb0228ba09ebe1b38eff43d8a5af9dbe069b3212fc619a2fab/image-png/Screenshot%202026-12-19%20214921.png)
+so i did not added too much just added a new support beam like part for the screen so it dont snap when screwed tight and desided to leave a hole on the top left corner so i can insert a thread and make it as a keychain.also added a hole for usb c charging thats it
+
+**Total time spent: 18m**
