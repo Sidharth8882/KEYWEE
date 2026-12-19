@@ -3,7 +3,7 @@ title: "KEYWEE"
 github: "https://github.com/Sidharth8882/KEYWEE.git"
 description: "its a key chain with a oled screen and a gyro paired with seed xiao esp2s3  with tracker funtionality\n"
 created_at: "2026-11-06"
-total_time: "13.30h"
+total_time: "21.30h"
 ---
 
 # November 8, 2026: I made the schematic
@@ -35,3 +35,16 @@ OKAY TODAY I MADE A BRAND NEW SCHEMATIC FOR MY KEYWEE.THIS IS BECAUSE MY OLD KIC
 guys i completed the pcb .i am really happy that this pcb turn out to be very beautiful .the thing iam really proud of is i didnt used via when routing.i added a squere on the pcb so i can solder a lipo battery under the microcontroller vbat pad.i added 4 m2 holes.and its a work of art right............guys.it took a while to make the propotion correct and looking aesthetically good and the positioning symmetry.all right iam going to sleep it is 2pm .
 
 **Total time spent: 5h**
+
+# December 19, 2026: case ......
+<!-- fabricate:entry 6921 -->
+
+![](https://fabricate.hackclub-assets.com/af53d3b62dcd917756a730c1d8ed3f492291f04198d4be1a833cd5700b0d43d7/image-png/Screenshot%202026-12-19%20203523.png)
+![](https://fabricate.hackclub-assets.com/f04649c6eae97ac3b65a5ab82c80ab99eb96d2c98ebca72df93e7c3ee4a9ff09/image-png/Screenshot%202026-12-19%20220244.png)
+![](https://fabricate.hackclub-assets.com/058787228029f635333f683d3e97726bed1830544ee7d98d574d6ecaaba22baa/image-png/Screenshot%202026-12-19%20230344.png)
+![](https://fabricate.hackclub-assets.com/239c6fb398cc77b7f1659013c7aa995f625123299f04ff3325f3527b1ee9bada/image-png/Screenshot%202026-12-19%20230350.png)
+![](https://fabricate.hackclub-assets.com/5cfa3b689f4433fd1361d52f2e9a6626795939c2f62083415ef957968b3787c3/image-png/Screenshot%202026-12-19%20065648.png)
+![](https://fabricate.hackclub-assets.com/528a3bef584a706bcf9648af867098a69943ac09144aaccadf218979f0e328af/image-png/Screenshot%202026-12-19%20203515.png)
+so today i work with the case .man it took a while and still not finished .its simple case with heatset insert compatability there are also photoes of my failiaures so check it out.iam ending the journal right now cause i really tired i have some allergic reactions so iam ending it .also this is not the final case .i need to add things to it.
+
+**Total time spent: 8h**
