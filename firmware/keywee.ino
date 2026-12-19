@@ -8,6 +8,7 @@
 #include <BLEUtils.h>
 #include <BLE2902.h>
 
+
 // OLED SPI pins
 const int PIN_OLED_CLK  = 7;  // D8
 const int PIN_OLED_MOSI = 9;  // D10
@@ -25,6 +26,8 @@ const float SHAKE_LIMIT      = 21.0;
 const unsigned long MIN_GAP  = 250;
 const unsigned long MAX_GAP  = 1500;
 const unsigned long COOLDOWN = 800;
+
+
 
 //  UART BLE UUIDs
 #define NUS_SERVICE_UUID "6E400001-B5A3-F393-E0A9-E50E24DCCA9E"
@@ -131,6 +134,7 @@ void setupBLE() {
   BLEDevice::startAdvertising();
 }
 
+
 void renderScreen() {
   display.clearBuffer();
 
@@ -224,6 +228,7 @@ void loop() {
     }
   }
 
+  
   if (oledActive) {
     renderScreen();
     delay(40);
