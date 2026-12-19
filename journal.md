@@ -3,7 +3,7 @@ title: "KEYWEE"
 github: "https://github.com/Sidharth8882/KEYWEE.git"
 description: "its a key chain with a oled screen and a gyro paired with seed xiao esp2s3  with tracker funtionality\n"
 created_at: "2026-11-06"
-total_time: "21.30h"
+total_time: "26h"
 ---
 
 # November 8, 2026: I made the schematic
@@ -48,3 +48,13 @@ guys i completed the pcb .i am really happy that this pcb turn out to be very be
 so today i work with the case .man it took a while and still not finished .its simple case with heatset insert compatability there are also photoes of my failiaures so check it out.iam ending the journal right now cause i really tired i have some allergic reactions so iam ending it .also this is not the final case .i need to add things to it.
 
 **Total time spent: 8h**
+
+# December 19, 2026 (entry 2): firmmmmmmmmmware
+<!-- fabricate:entry 6929 -->
+
+okay okay okay .today iam tooo proud that i completed a complex coding myself with help of googling youtube and my tiny teeny brain.ia dont what to add on the photoes but i will add some .the code is consist of a animation text like hello bouncing up and down.there is the tracking like ble and if i shook the keywee one time it will turn on double shook turn off it .i also a bit confused with deep sleep but then i changed it to light sleep so the tracker still works
+
+![](https://fabricate.hackclub-assets.com/914339389eb643ea148da9be97b22b6d820eccd2c06c6dec2c17ceb0846f7f7b/image-png/image.png)
+ i dont know will fully work but i am confident some of will work without no proble
+
+**Total time spent: 4h 30m**
