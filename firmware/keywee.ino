@@ -8,7 +8,6 @@
 #include <BLEUtils.h>
 #include <BLE2902.h>
 
-
 // OLED SPI pins
 const int PIN_OLED_CLK  = 7;  // D8
 const int PIN_OLED_MOSI = 9;  // D10
@@ -25,22 +24,17 @@ const int PIN_MPU_INT   = 2;  // D1
 const float SHAKE_LIMIT      = 21.0;
 const unsigned long MIN_GAP  = 250;
 const unsigned long MAX_GAP  = 1500;
-const unsigned long COOLDOWN = 800;
-
-
+const unsigned long COOLDOWN = 800
 
 //  UART BLE UUIDs
 #define NUS_SERVICE_UUID "6E400001-B5A3-F393-E0A9-E50E24DCCA9E"
 #define NUS_RX_UUID      "6E400002-B5A3-F393-E0A9-E50E24DCCA9E"
 #define NUS_TX_UUID      "6E400003-B5A3-F393-E0A9-E50E24DCCA9E"
-
 U8G2_SH1106_128X64_NONAME_F_4W_HW_SPI display(U8G2_R0, PIN_OLED_CS, PIN_OLED_DC, PIN_OLED_RES);
 Adafruit_MPU6050 mpu;
-
 BLEServer *bleServer = nullptr;
 BLECharacteristic *txChar = nullptr;
 bool phoneConnected = false;
-
 bool oledActive = true;
 bool alertActive = false;
 unsigned long lastToggleMs = 0;
@@ -228,7 +222,6 @@ void loop() {
     }
   }
 
-  
   if (oledActive) {
     renderScreen();
     delay(40);
