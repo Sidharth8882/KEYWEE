@@ -25,7 +25,7 @@ ONSHAPE PROJECT LINK (https://cad.onshape.com/documents/37bdb89cd9f14ea264d6cb05
 | Seeed Studio XIAO ESP32S3 | 1 | $12.87 | $12.87 | [Robu.in](https://robu.in) |
 | MPU-6050 3-Axis Accelerometer and Gyro Sensor | 1 | $1.67 | $1.67 | [Robu.in](https://robu.in) |
 | 1.3 Inch 128x64 OLED Display Module (SPI - V2) | 1 | $5.53 | $5.53 | [Robu.in](https://robu.in) |
-| WLY602040 3.7V 400mAh 1S LiPo Battery | 1 | $2.37 | $2.37 | [Robu.in](https://robu.in) |
+| 602040 3.7V 400mAh Rechargeable Lithium Polymer Battery with PCM Protection | 1 | $3.07 | $3.07 | [Amazon.in](https://amazon.in) |
 | EasyMech M2×10mm Socket Head Cap Bolt & Nut (12 pcs) | 1 | $2.59 | $2.59 | [Robu.in](https://robu.in) |
 | M2 × 4 mm Brass Heat-Set Insert (10 pcs) | 1 | $0.49 | $0.49 | [Robu.in](https://robu.in) |
 | Hexagon Socket Screw Keys Allen Wrench 1.5mm (Pack of 5) | 1 | $0.42 | $0.42 | [Robu.in](https://robu.in) |
@@ -33,4 +33,4 @@ ONSHAPE PROJECT LINK (https://cad.onshape.com/documents/37bdb89cd9f14ea264d6cb05
 | Custom PCB Fabrication | 1 | $10.22 | $10.22 | [Zbotic.in](https://zbotic.in) |
 | 3D Printing Service | 1 | $4.90 | $4.90 | [Robu.in](https://robu.in) |
 | Shipping | 1 | $3.00 | $3.00 | - |
-| **Total (Incl. Tax & Shipping)** | **10** | - | **$46.75** | - |
+| **Total (Incl. Tax & Shipping)** | **10** | - | **$47.45** | - |
