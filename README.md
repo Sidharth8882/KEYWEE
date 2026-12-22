@@ -20,17 +20,18 @@ ONSHAPE PROJECT LINK (https://cad.onshape.com/documents/37bdb89cd9f14ea264d6cb05
 
 ## Bill of Materials (BOM)
 
+
 | Item | Qty | Unit Price (USD) | Total Price (USD) | Link |
 | :--- | :---: | :---: | :---: | :--- |
-| Seeed Studio XIAO ESP32S3 | 1 | $12.87 | $12.87 | [Robu.in](https://robu.in) |
-| MPU-6050 3-Axis Accelerometer and Gyro Sensor | 1 | $1.67 | $1.67 | [Robu.in](https://robu.in) |
-| 1.3 Inch 128x64 OLED Display Module (SPI - V2) | 1 | $5.53 | $5.53 | [Robu.in](https://robu.in) |
-| 602040 3.7V 400mAh Rechargeable Lithium Polymer Battery with PCM Protection | 1 | $3.07 | $3.07 | [Amazon.in](https://amazon.in) |
-| EasyMech M2×10mm Socket Head Cap Bolt & Nut (12 pcs) | 1 | $2.59 | $2.59 | [Robu.in](https://robu.in) |
-| M2 × 4 mm Brass Heat-Set Insert (10 pcs) | 1 | $0.49 | $0.49 | [Robu.in](https://robu.in) |
-| Hexagon Socket Screw Keys Allen Wrench 1.5mm (Pack of 5) | 1 | $0.42 | $0.42 | [Robu.in](https://robu.in) |
-| Kidultz Stainless Steel Wire Rope Key Ring Cables 150mm×1.5mm (10 pcs) | 1 | $2.69 | $2.69 | [Amazon.in](https://amazon.in) |
-| Custom PCB Fabrication | 1 | $10.22 | $10.22 | [Zbotic.in](https://zbotic.in) |
-| 3D Printing Service | 1 | $4.90 | $4.90 | [Robu.in](https://robu.in) |
+| Seeed Studio XIAO ESP32S3 | 1 | $12.87 | $12.87 | [Robu.in](https://robu.in/product/seeed-studio-xiao-esp32s3-2-4ghz-wifi-ble-5-0/) |
+| MPU-6050 3-Axis Accelerometer and Gyro Sensor | 1 | $1.67 | $1.67 | [Robu.in](https://robu.in/product/mpu-6050-gyro-sensor-2-accelerometer/) |
+| 1.3 Inch 128x64 OLED Display Module (SPI - V2) | 1 | $5.53 | $5.53 | [Robu.in](https://robu.in/product/1-3-oled-display-v2/) |
+| 602040 3.7V 400mAh Rechargeable Lithium Polymer Battery with PCM Protection | 1 | $3.07 | $3.07 | [Amazon.in](https://www.amazon.in/602040-Rechargeable-Protection-Bluetooth-Electronics/dp/B0H18L4NR2/) |
+| EasyMech M2×10mm Socket Head Cap Bolt & Nut (12 pcs) | 1 | $2.59 | $2.59 | [Robu.in](https://robu.in/product/easymech-set-m2-x-10mm-socket-head-cap-allen-bolt-nut-12-pcs/) |
+| M2 × 4 mm Brass Heat-Set Insert (10 pcs) | 1 | $0.49 | $0.49 | [Robu.in](https://robu.in/product/m2-x-4-mm-brass-insert/) |
+| Hexagon Socket Screw Keys Allen Wrench 1.5mm (Pack of 5) | 1 | $0.42 | $0.42 | [Robu.in](https://robu.in/product/hexagon-socket-screw-keys-allen-wrench-1-5mm/) |
+| Kidultz Stainless Steel Wire Rope Key Ring Cables 150mm×1.5mm (10 pcs) | 1 | $2.69 | $2.69 | [Amazon.in](https://www.amazon.in/Kidultz-Different-Pendant-Outdoor-Stainless/dp/B0FX2QYGTH/) |
+| Custom PCB Fabrication | 1 | $10.22 | $10.22 | [Zbotic.in](https://zbotic.in/pcb-service/) |
+| 3D Printing Service | 1 | $4.90 | $4.90 | [Robu.in](https://robu.in/product/3d-printing-service1/) |
 | Shipping | 1 | $3.00 | $3.00 | - |
 | **Total (Incl. Tax & Shipping)** | **10** | - | **$47.45** | - |
