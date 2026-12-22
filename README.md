@@ -1,5 +1,11 @@
 # KEYWEE
-KEYWEE is a small key chain with an oled screen and a gyro. It has two purposes one is showing animations on the screen and use it as a keychain and the other thing is that we can use this as a bluetooth tracker with the help of a third party app. This is made with the xiao esp32s3 microcontroller.The main purpose of the the project is to help people who frequently forget their keys this is going to be a big help.  
+KEYWEE is a small key chain with an oled screen and a gyro. It has two purposes one is showing animations on the screen and use it as a keychain and the other thing is that we can use this as a bluetooth tracker with the help of a third party app. This is made with the xiao esp32s3 microcontroller.The main purpose of the the project is to help people who frequently forget their keys this is going to be a big help.
+
+# MAIN FEATURES 
+* SHAKE TO TURN ON AND SHAKE TO TURN OFF
+* KEYWEE CAN RUN CUSTOM ANIMATIONS
+* IT IS A BLE TRACKER
+* IT IS A CUTE KEYCHAIN
 
 ## PCB
 
@@ -15,8 +21,6 @@ ONSHAPE PROJECT LINK (https://cad.onshape.com/documents/37bdb89cd9f14ea264d6cb05
 <img width="760" height="652" alt="image" src="https://github.com/user-attachments/assets/4d98918c-7e4c-40ad-aafa-f5e998d02af6" />
 
 <img width="641" height="746" alt="image" src="https://github.com/user-attachments/assets/7887d67f-55f4-4f97-9373-e189327162ac" />
-
-## Bill of Materials (BOM)
 
 ## Bill of Materials (BOM)
 
