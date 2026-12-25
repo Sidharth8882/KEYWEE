@@ -3,7 +3,7 @@ title: "KEYWEE"
 github: "https://github.com/Sidharth8882/KEYWEE.git"
 description: "its a key chain with a oled screen and a gyro paired with seed xiao esp2s3  with tracker funtionality\n"
 created_at: "2026-11-06"
-total_time: "26h 18m"
+total_time: "26h 36m"
 ---
 
 # November 8, 2026: I made the schematic
@@ -67,5 +67,16 @@ okay okay okay .today iam tooo proud that i completed a complex coding myself wi
 ![](https://fabricate.hackclub-assets.com/e41e44d8db175cbc2d84d4bc86903216a9b3f80805d3772e409a07cbbeefa9c5/image-png/Screenshot%202026-12-19%20214806.png)
 ![](https://fabricate.hackclub-assets.com/cc24de3f44bd2cdb0228ba09ebe1b38eff43d8a5af9dbe069b3212fc619a2fab/image-png/Screenshot%202026-12-19%20214921.png)
 so i did not added too much just added a new support beam like part for the screen so it dont snap when screwed tight and desided to leave a hole on the top left corner so i can insert a thread and make it as a keychain.also added a hole for usb c charging thats it
+
+**Total time spent: 18m**
+
+# December 25, 2026: touch up
+<!-- fabricate:entry 7758 -->
+
+![](https://fabricate.hackclub-assets.com/6acad59cdc215a67b2f0434cc700492778b343b475067b2a3e815c9103dc9f5f/image-png/Screenshot%202026-12-25%20184328.png)
+![](https://fabricate.hackclub-assets.com/70b37ab4c4c3ff7c6c858f4a175375193796abd603214c4655c8380b12dceb6f/image-png/Screenshot%202026-12-25%20190319.png)
+![](https://fabricate.hackclub-assets.com/47b5183710d966c2dfdf2e21ee63115d83184097876dae9404b06518ad21c6c2/image-png/Screenshot%202026-12-25%20190349.png)
+
+today i just made everythings corner rounded . i made rounded edge on the pcb and the case also added a bezel for the screen . it made a huge difference in the look .later it was just a box now it is a proper case.
 
 **Total time spent: 18m**
