@@ -18,9 +18,11 @@ KEYWEE is a small key chain with an oled screen and a gyro. It has two purposes 
 ### CAD
 ONSHAPE PROJECT LINK (https://cad.onshape.com/documents/37bdb89cd9f14ea264d6cb05/w/8a36f33753dff4edf1e530d2/e/c1054a6603c7527988e3a3cd?renderMode=0&uiState=6b27b7a1d377dfd7d3ad16ee)
 
-<img width="760" height="652" alt="image" src="https://github.com/user-attachments/assets/4d98918c-7e4c-40ad-aafa-f5e998d02af6" />
+<img width="965" height="980" alt="Screenshot_20261227_164513_Samsung Browser" src="https://github.com/user-attachments/assets/ae4c55ae-184a-4dc9-92e6-bba30ed97308" />
 
-<img width="641" height="746" alt="image" src="https://github.com/user-attachments/assets/7887d67f-55f4-4f97-9373-e189327162ac" />
+<img width="994" height="1243" alt="Screenshot_20261227_164452_Samsung Browser" src="https://github.com/user-attachments/assets/24352761-caf0-4ccc-8c68-269b279db5c3" />
+
+
 
 ## Bill of Materials (BOM)
 
