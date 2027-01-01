@@ -27,17 +27,20 @@ ONSHAPE PROJECT LINK (https://cad.onshape.com/documents/37bdb89cd9f14ea264d6cb05
 ## Bill of Materials (BOM)
 
 
-| Item | Qty | Unit Price (USD) | Total Price (USD) | Link |
-| :--- | :---: | :---: | :---: | :--- |
-| Seeed Studio XIAO ESP32S3 | 1 | $12.87 | $12.87 | [Robu.in](https://robu.in/product/seeed-studio-xiao-esp32s3-2-4ghz-wifi-ble-5-0/) |
-| MPU-6050 3-Axis Accelerometer and Gyro Sensor | 1 | $1.67 | $1.67 | [Robu.in](https://robu.in/product/mpu-6050-gyro-sensor-2-accelerometer/) |
-| 1.3 Inch 128x64 OLED Display Module (SPI - V2) | 1 | $5.53 | $5.53 | [Robu.in](https://robu.in/product/1-3-oled-display-v2/) |
-| 602040 3.7V 400mAh Rechargeable Lithium Polymer Battery with PCM Protection | 1 | $3.07 | $3.07 | [Amazon.in](https://www.amazon.in/602040-Rechargeable-Protection-Bluetooth-Electronics/dp/B0H18L4NR2/) |
-| EasyMech M2×10mm Socket Head Cap Bolt & Nut (12 pcs) | 1 | $2.59 | $2.59 | [Robu.in](https://robu.in/product/easymech-set-m2-x-10mm-socket-head-cap-allen-bolt-nut-12-pcs/) |
-| M2 × 4 mm Brass Heat-Set Insert (10 pcs) | 1 | $0.49 | $0.49 | [Robu.in](https://robu.in/product/m2-x-4-mm-brass-insert/) |
-| Hexagon Socket Screw Keys Allen Wrench 1.5mm (Pack of 5) | 1 | $0.42 | $0.42 | [Robu.in](https://robu.in/product/hexagon-socket-screw-keys-allen-wrench-1-5mm/) |
-| Kidultz Stainless Steel Wire Rope Key Ring Cables 150mm×1.5mm (10 pcs) | 1 | $2.69 | $2.69 | [Amazon.in](https://www.amazon.in/Kidultz-Different-Pendant-Outdoor-Stainless/dp/B0FX2QYGTH/) |
-| Custom PCB Fabrication | 1 | $10.22 | $10.22 | [Zbotic.in](https://zbotic.in/pcb-service/) |
-| 3D Printing Service | 1 | $4.90 | $4.90 | [Robu.in](https://robu.in/product/3d-printing-service1/) |
-| Shipping | 1 | $3.00 | $3.00 | - |
-| **Total (Incl. Tax & Shipping)** | **10** | - | **$47.45** | - |
+
+| Part | Type | Quantity | Unit price (USD) | Line total (USD) | Link | Vendor | Funding | Notes |
+| :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
+| Seeed Studio XIAO ESP32S3 | Part | 1 | 12.70 | 12.70 | [Robu.in](https://robu.in) | robu | Grant | |
+| MPU-6050 3-Axis Accelerometer and Gyro Sensor | Part | 1 | 1.51 | 1.51 | [Robu.in](https://robu.in) | robu | Grant | |
+| 1.3 Inch 128x64 OLED Display Screen Module with SPI Serial Interface - V2 | Part | 1 | 5.23 | 5.23 | [Robu.in](https://robu.in) | robu | Grant | |
+| KP Original Battery 3.7V 400mAh Rechargeable Battery for Bluetooth Speaker, Headphone, Hands-Free Devices | Part | 1 | 3.17 | 3.17 | [Amazon.in](https://amazon.in) | AMAZON | Grant | |
+| Kidultz Stainless Steel Wire Rope Key Ring Cables 150mm*1.5mm (10 pcs) | Part | 1 | 2.66 | 2.66 | [Amazon.in](https://amazon.in) | AMAZON | Grant | |
+| Allen Key - 1.5mm | Part | 1 | 0.06 | 0.06 | [OnlyScrews](https://onlyscrews.in) | onlyscrews | Grant | |
+| M2 X 4mm Brass Threaded Inserts (Dia. 2mm, Length 4mm) | Part | 1 | 0.09 | 0.09 | [OnlyScrews](https://onlyscrews.in) | onlyscrews | Grant | |
+| M2 X 12mm Hex (Allen) Socket Head High Tensile(12.9) Black oxide screw (Dia. 2mm, Length 12mm) | Part | 4 | 0.06 | 0.26 | [OnlyScrews](https://onlyscrews.in) | onlyscrews | Grant | |
+| OnlyScrews Shipping & Tax | Shipping | 1 | 0.71 | 0.71 | | onlyscrews | Grant | ₹60.00 shipping + ₹6.80 tax |
+| 3D Print - FDM PLA Glass  | 3D printed | 1 | 0.55 | 0.55 | [Zbotic.in](https://zbotic.in) | ZBOTICS | Grant | Glass Purple \| 35.4 x 50 x 10.6 mm \| 20% Infill |
+| 3D Print - FDM PLA Glass | 3D printed | 1 | 0.56 | 0.56 | [Zbotic.in](https://zbotic.in) | ZBOTICS | Grant | Glass Purple \| 4.2 x 4.2 x 2.43 mm |
+| 3D Print - FDM PLA Glass | 3D printed | 1 | 1.07 | 1.07 | [Zbotic.in](https://zbotic.in) | ZBOTICS | Grant | 1 remaining item in cart |
+| Custom PCB Fabrication | PCB | 1 | 10.08 | 10.08 | [Zbotic.in](https://zbotic.in) | ZBOTICS | Grant | 2 Layers \| 30.4 x 44.5 mm \| Green \| 5 boards |
+| **Total** | | | | **38.65 (+shipping)** | | | | |
