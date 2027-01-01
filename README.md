@@ -11,9 +11,11 @@ KEYWEE is a small key chain with an oled screen and a gyro. It has two purposes 
 
 <img width="3508" height="2480" alt="image" src="https://github.com/user-attachments/assets/fc270342-c236-46ff-ba6b-2ede0fefa7c9" />
 
-<img width="557" height="716" alt="image" src="https://github.com/user-attachments/assets/63c68e52-21ff-41c8-a730-b57023e1132a" />
+<img width="1187" height="857" alt="Screenshot 2027-01-02 010937" src="https://github.com/user-attachments/assets/aa606f31-0a72-4af0-9ccf-d9c7a9f3ef44" />
 
-<img width="721" height="557" alt="image" src="https://github.com/user-attachments/assets/3332ad8f-cb96-42b0-8053-a8a3053b2219" />
+<img width="1672" height="931" alt="Screenshot 2027-01-02 011007" src="https://github.com/user-attachments/assets/704de605-4e59-4141-a96b-906f06fd8b3b" />
+
+<img width="1672" height="947" alt="Screenshot 2027-01-02 010952" src="https://github.com/user-attachments/assets/dfddae82-2094-4e29-b926-f70d7186a88c" />
 
 ### CAD
 ONSHAPE PROJECT LINK (https://cad.onshape.com/documents/37bdb89cd9f14ea264d6cb05/w/8a36f33753dff4edf1e530d2/e/c1054a6603c7527988e3a3cd?renderMode=0&uiState=6b27b7a1d377dfd7d3ad16ee)
