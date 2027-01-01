@@ -3,7 +3,7 @@ title: "KEYWEE"
 github: "https://github.com/Sidharth8882/KEYWEE.git"
 description: "its a key chain with a oled screen and a gyro paired with seed xiao esp2s3  with tracker funtionality\n"
 created_at: "2026-11-06"
-total_time: "26h 36m"
+total_time: "31h 36m"
 ---
 
 # November 8, 2026: I made the schematic
@@ -80,3 +80,35 @@ so i did not added too much just added a new support beam like part for the scre
 today i just made everythings corner rounded . i made rounded edge on the pcb and the case also added a bezel for the screen . it made a huge difference in the look .later it was just a box now it is a proper case.
 
 **Total time spent: 18m**
+
+# January 2, 2027: RESUBMITTING
+<!-- fabricate:entry 8789 -->
+
+OKAY the first problem
+
+*the battery is now finally able to connect because i added a small squere on the pcb .the battery is placed under the case and the wire is connected through the hole to the back pad of the microcontroller where i made another space in the pcb.
+![](https://fabricate.hackclub-assets.com/26229bc7937b851a60cb4ea8a5f79788bf27b809722f0f5ace2b8f24e6097cd9/image-png/Screenshot%202027-01-01%20230052.png)
+![](https://fabricate.hackclub-assets.com/77cc874d5a7f7beffeffb190d053c4403e11c53bc825c16a58566751b3f28972/image-png/Screenshot%202027-01-01%20230034.png)
+![](https://fabricate.hackclub-assets.com/fb046034d25f7b5b3129c71a89a9ca683d7212f3cec7a015f455a99a508397a4/image-png/Screenshot%202027-01-01%20234545.png)
+
+The second problem 
+
+*I changed the battery size so i can fit the battery inside the the case with some clearance.
+
+![](https://fabricate.hackclub-assets.com/a5b9a9fea9e9a0852243d1942b590363878326f27e1aebd50d0729388b28bd83/image-png/image.png)
+
+(3rd one was cleared on slack )THE KEY CHAIN WAS CONNECTED THROUGH TOP LEFT HOLE
+
+4th
+
+* i cleared all the old bom and csv files and made new ones with on stock items and added the 3d printing cart photo 
+
+ALSO edited the pcb project files and drill and gerber cause i added some changes
+
+![](https://fabricate.hackclub-assets.com/53ff0180c46735ea37f8ca60499f53cbf95a05e6c203c458f04d8e4da560ac72/image-png/Screenshot%202027-01-02%20002526.png)
+![](https://fabricate.hackclub-assets.com/287cda2fa616a2c1629150ac38a7ab8d9a58f56e300a607d40954a5254b6cd03/image-png/Screenshot%202027-01-02%20002721.png)
+![](https://fabricate.hackclub-assets.com/264bf8564052049445eb772d9efa0a6cc5d7f393f4defcc1dd089a7124cfac7b/image-png/Screenshot%202027-01-02%20002335.png)
+![](https://fabricate.hackclub-assets.com/0d55416a927a26fde701da8b1603f1ab0678c9d67ccb5691afd9c5bc6a4a9d4b/image-png/Screenshot%202027-01-02%20000304.png)
+![](https://fabricate.hackclub-assets.com/19e660ddc1b117f7750a6240a4f7f1c199ffd3ca50fd0c12cae0577a95cc44fb/image-png/Screenshot%202027-01-01%20234850.png)
+
+**Total time spent: 5h**
